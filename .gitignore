@@ -1,0 +1,14 @@
+# IDE
+.idea/
+
+# Compiled binaries
+video_app
+
+# macOS
+.DS_Store
+
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
